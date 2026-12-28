@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "local.cliproxyapi",
+	"version": "0.2.0",
+	"title": "CLIProxyAPI",
+	"description": "A model provider for a CLIProxyAPI gateway: discovers its models, reads their limits and capabilities, and fills in names, prices and thinking levels from models.dev.",
+	"icon": "cloud",
+	"requires": ["pi.providers", "pi.auth", "pi.secrets"]
+}
